@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            color: black;
+        }
+        header{
+            background-color: black;
+            color: white;
+            height: 80px;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 100%;
+        }
+        .logo{
+            font-weight: bold;
+            font-size: 28px;
+            letter-spacing: 3px;
+        }
+         .logo img{
+            height: 30px;
+            width: 30px;
+        }
+        ul{
+            display: flex;
+            gap: 35px;
+        }
+        ul li{
+            list-style-type: none;
+        }
+        ul a{
+           text-decoration: none;
+           color: white;
+           font-size: 18px;
+        }
+        .btn a{
+            text-decoration: none;
+            background-color: white;
+            color: black;
+            padding: 12px 23px;
+            font-weight: bold;
+             font-size: 18px;
+        }
+        .link ul{
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            background-color: gray;
+            border-radius: 10px;
+            padding: 10px 80px 10px 10px;
+            color: black;
+        }
+        
+        .link{
+            display: none;
+            flex-direction: column;
+        }
+
+        .navbar 
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./logo nike.jpg" alt="">
+                NIKE
+            </div>
+            <ul>
+                <li><a href="">home</a></li>
+                <li class="link">
+                    <a href="">services
+<ul>
+                        <li>service 1</li>
+                        <li>service 2</li>
+                        <li>service 3</li>
+                        <li>service 4</li>
+                     </ul>
+                    </a>
+                    </li>
+                     
+            
+
+                <li><a href="">abuot us</a></li>
+                <li><a href="">contact us</a></li>
+            </ul>
+            <div class="button">
+                <button>sign up</button>
+                log in
+            </div>
+
+            
+
+        </nav>
+    </header>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            width: 350px;
+            height: 350px;
+            background-color: blue;
+            color: white;
+            transition: transform 1s ease-in;
+             transform-origin: bottom right; 
+             transform:preseve-3d; 
+        }
+        .card:hover{
+             transform: translate(100px,100px) scale(-1.5); 
+            transform: rotateY(360deg);
+             <!-- transform:traslate(200px,200px) skew(45deg,80deg);  -->
+        }
+         .card1{
+            width: 350px;
+            height: 350px;
+            background-color: red;
+            color: white;
+            transform-origan: bottom right 1s ease in;
+        }
+        .card1:hover{
+             transform: translate(100px,100px) scale(-1.5);  
+            <!-- transform: rotateY(360deg); -->
+              <!-- transform:traslate(200px,200px) skew(45deg,80deg); -->
+        }
+         .card2{
+            width: 350px;
+            height: 350px;
+            background-color: aqua;
+            color: white;
+        }card1:hover{
+             transform: translate(100px,100px) scale(-1.5);  
+            <!-- transform: rotateY(360deg); -->
+              <!-- transform:traslate(200px,200px) skew(45deg,80deg); -->
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="card">
+       <h1> testing </h1>
+    </div>
+     <div class="card1">
+       <h1> testing </h1>
+    </div>
+     <div class="card2">
+       <h1> testing </h1>
+    </div>
+</body>
+</html>
